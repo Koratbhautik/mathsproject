@@ -1,18 +1,8 @@
 """
 app.py
 ======
-Flask Web Application — Project 6: Markov Chain Next-Word Predictor
+Flask Web Application — Project: Markov Chain Next-Word Predictor
 
-Routes:
-  GET  /              → Main UI
-  POST /train         → Train model on uploaded/default corpus
-  POST /predict       → Get top-3 next-word predictions
-  GET  /generate      → Generate a sample sentence
-  GET  /stats         → Corpus & model statistics
-  GET  /accuracy      → Top-3 accuracy evaluation
-  GET  /benchmark     → HashMap vs Trie speed comparison
-  GET  /matrix        → Transition probability matrix
-  GET  /perplexity    → Perplexity scores (bigram vs trigram)
 """
 
 import os
